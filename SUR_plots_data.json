@@ -45,7 +45,7 @@
     },
     "plot1497": {
       "title": "Участок 1497",
-      "status": "available",
+      "status": "reserved",
       "area": 7.41,
       "ownerGroup": "SUR",
       "cadastralNumber": "47:23:0439002:1497",
@@ -126,7 +126,7 @@
     },
     "plot1508": {
       "title": "Участок 1508",
-      "status": "available",
+      "status": "reserved",
       "area": 7.0,
       "ownerGroup": "SUR",
       "cadastralNumber": "47:23:0439002:1508",
@@ -405,7 +405,7 @@
     },
     "plot1539": {
       "title": "Участок 1539",
-      "status": "reserved",
+      "status": "sold",
       "area": 6.0,
       "ownerGroup": "SUR",
       "cadastralNumber": "47:23:0439002:1539",
@@ -2855,7 +2855,7 @@
     },
     "plot1886": {
       "title": "Участок 1886",
-      "status": "available",
+      "status": "sold",
       "area": 6.0,
       "ownerGroup": "SUR",
       "cadastralNumber": "47:23:0439002:1886",
