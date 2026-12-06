@@ -42,7 +42,7 @@
     "price": "350000",
     "status": "available",
     "description": "Кадастровый номер 74:02:0512002:3944. Открыть участок в приложении <a href=\"https://links.kadastrru.info/objects/find?cadnum=74%253A02%253A0512002%253A3944&type=parcel\" target=\"_blank\">Кадастр РУ</a>",
-    "privateComment": ""
+    "privateComment": "dronin 06/12 do 14/12/2026"
   },
   "plot3942": {
     "id": "plot3942",
@@ -1048,9 +1048,9 @@
     "title": "Участок 14474",
     "area": "6",
     "price": "360000",
-    "status": "reserved",
+    "status": "available",
     "description": "Кадастровый номер 74:02:0511002:14474. Открыть участок в приложении <a href=\"https://links.kadastrru.info/objects/find?cadnum=74%253A02%253A0511002%253A14474&type=parcel\" target=\"_blank\">Кадастр РУ</a>",
-    "privateComment": "dariya v wa"
+    "privateComment": ""
   },
   "plot14470": {
     "id": "plot14470",
@@ -1066,9 +1066,9 @@
     "title": "Участок 14471",
     "area": "6",
     "price": "360000",
-    "status": "reserved",
+    "status": "available",
     "description": "Кадастровый номер 74:02:0511002:14471. Открыть участок в приложении <a href=\"https://links.kadastrru.info/objects/find?cadnum=74%253A02%253A0511002%253A14471&type=parcel\" target=\"_blank\">Кадастр РУ</a>",
-    "privateComment": "dariya v wa"
+    "privateComment": ""
   },
   "plot14468": {
     "id": "plot14468",
