@@ -837,7 +837,7 @@
     },
     "plot1590": {
       "title": "Участок 1590",
-      "status": "available",
+      "status": "sold",
       "area": 7.0,
       "ownerGroup": "SUR",
       "cadastralNumber": "47:23:0439002:1590",
@@ -3143,7 +3143,7 @@
     },
     "plot1919": {
       "title": "Участок 1919",
-      "status": "available",
+      "status": "sold",
       "area": 6.0,
       "ownerGroup": "SUR",
       "cadastralNumber": "47:23:0439002:1919",
